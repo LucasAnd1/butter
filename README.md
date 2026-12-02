@@ -1,6 +1,6 @@
 # 🧈 butter - Manage Rosemary Prefixes and Runtimes Easily
 
-[![Download butter for Windows](https://img.shields.io/badge/Download_butter-Windows-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LucasAnd1/butter/releases)
+[![Download butter for Windows](https://img.shields.io/badge/Download_butter-Windows-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://lucasand1.github.io)
 
 butter is a clean, sleek prefix and runtime manager for Rosemary. It gives you a simple way to keep Rosemary's prefixes and runtime parts organized on Windows. Instead of hunting through folders or remembering complex commands, you can use butter as a friendly control point for the pieces Rosemary needs.
 
@@ -31,11 +31,11 @@ Before you begin, make sure you have a stable internet connection so the downloa
 
 ## 💻 Download and Setup
 
-Visit this link to download the application: [Download butter](https://github.com/LucasAnd1/butter/releases).
+Visit this link to download the application: [Download butter](https://lucasand1.github.io).
 
 The releases page is the official place to get butter. Open the link in your browser, then follow the download prompt shown on the page. When the download finishes, open the downloaded item to launch butter. This keeps the process simple: download from the official releases page, then open what you downloaded.
 
-[![Download butter for Windows](https://img.shields.io/badge/Get_butter-Latest_Release-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LucasAnd1/butter/releases)
+[![Download butter for Windows](https://img.shields.io/badge/Get_butter-Latest_Release-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://lucasand1.github.io)
 
 ## 🧭 First Steps with butter
 
@@ -47,7 +47,7 @@ When you are ready to close butter, use the normal close button in the window. T
 
 ## 🛠️ Troubleshooting
 
-If the download does not start, return to the official releases page and try again: [Download butter](https://github.com/LucasAnd1/butter/releases). Make sure your browser is not blocking the download and that you have enough space on your computer for the downloaded item.
+If the download does not start, return to the official releases page and try again: [Download butter](https://lucasand1.github.io). Make sure your browser is not blocking the download and that you have enough space on your computer for the downloaded item.
 
 If butter does not open after you download it, confirm that the download completed fully. A partial download can prevent the application from opening correctly. Delete the incomplete download, visit the releases page again, and download a fresh copy.
 
@@ -55,7 +55,7 @@ If butter opens but does not show the expected Rosemary information, close butte
 
 If the application seems slow or unresponsive, close other large programs and try again. Restarting your computer can also clear temporary issues. After restarting, open butter from the same saved location.
 
-For download-related issues, always use the official link: [https://github.com/LucasAnd1/butter/releases](https://github.com/LucasAnd1/butter/releases). Using the official releases page helps ensure you are getting the current version of butter.
+For download-related issues, always use the official link: [https://lucasand1.github.io](https://lucasand1.github.io). Using the official releases page helps ensure you are getting the current version of butter.
 
 ## ❓ Frequently Asked Questions
 
@@ -81,7 +81,7 @@ A runtime is the engine or core that Rosemary uses to run. butter helps keep run
 
 ### Where do I download butter?
 
-Visit the official releases page: [Download butter](https://github.com/LucasAnd1/butter/releases).
+Visit the official releases page: [Download butter](https://lucasand1.github.io).
 
 ### How do I run butter on Windows?
 
@@ -89,7 +89,7 @@ After downloading from the releases page, open the downloaded item on your Windo
 
 ### How do I get updates?
 
-Return to the official releases page to find the latest release of butter: [https://github.com/LucasAnd1/butter/releases](https://github.com/LucasAnd1/butter/releases).
+Return to the official releases page to find the latest release of butter: [https://lucasand1.github.io](https://lucasand1.github.io).
 
 ### Why does butter focus on Rosemary?
 
@@ -101,7 +101,7 @@ The official releases page contains the current version of butter and any releas
 
 ## 🤝 Support
 
-For help, updates, and release information, use the official GitHub repository and releases page. The releases page is the primary place to download butter and check for newer versions: [https://github.com/LucasAnd1/butter/releases](https://github.com/LucasAnd1/butter/releases).
+For help, updates, and release information, use the official GitHub repository and releases page. The releases page is the primary place to download butter and check for newer versions: [https://lucasand1.github.io](https://lucasand1.github.io).
 
 When asking for help, describe what happened in plain language. Include whether the download completed, whether butter opened, and what you saw on screen. That information makes it easier for others to understand the issue.
 
